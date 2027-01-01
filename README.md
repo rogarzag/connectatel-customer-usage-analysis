@@ -1,6 +1,6 @@
 # ConnectaTel Customer Usage & Segmentation Analysis
 
-Most customers fell into the medium-usage segment. I used Python to compare usage patterns and identify groups worth targeting for retention.
+Most customers fell into the **medium-usage segment**. I used Python to compare behavior across groups and recommended prioritizing retention in the largest segment. A follow-up test could measure whether engagement offers change usage.
 
 [Professional portfolio](https://rogarzag.github.io/#projects) · [GitHub portfolio](https://github.com/rogarzag) · [Rodrigo Garza García](https://www.linkedin.com/in/rodrigogarzamx/)
 
@@ -142,6 +142,16 @@ The observed extreme values were considered plausible customer behavior and were
 - Maintain a competitive value proposition for the **Adult** segment, which represents approximately half of the customer base.
 - Strengthen the offer for **Young** customers to increase their participation within the customer base.
 
+## Reproducibility
+
+The analysis is contained in `ConnectaTel_Customer_Usage_Segmentation_Analysis.ipynb`.
+
+The required datasets are available in the `data/` directory and are loaded using relative paths. The notebook uses `pandas`, `numpy`, `matplotlib`, and `seaborn` and can be executed from top to bottom in a Jupyter-compatible environment.
+
+## Conclusion
+
+The analysis found that Medium Usage customers make up the largest segment and describes how usage differs by plan and age group. High usage values were kept because they appeared possible rather than confirmed errors. The suggested retention and engagement actions are ideas for further review; the project did not test whether they reduce churn.
+
 ## Repository Structure
 
 ```text
@@ -155,13 +165,3 @@ connectatel-customer-usage-analysis/
 ├── ConnectaTel_Customer_Usage_Segmentation_Analysis.ipynb
 └── README.md
 ```
-
-## Reproducibility
-
-The analysis is contained in `ConnectaTel_Customer_Usage_Segmentation_Analysis.ipynb`.
-
-The required datasets are available in the `data/` directory and are loaded using relative paths. The notebook uses `pandas`, `numpy`, `matplotlib`, and `seaborn` and can be executed from top to bottom in a Jupyter-compatible environment.
-
-## Conclusion
-
-The analysis found that Medium Usage customers make up the largest segment and describes how usage differs by plan and age group. High usage values were kept because they appeared possible rather than confirmed errors. The suggested retention and engagement actions are ideas for further review; the project did not test whether they reduce churn.

@@ -1,17 +1,17 @@
 # ConnectaTel Customer Usage & Segmentation Analysis
 
-**Author:** [Rodrigo Garza García](https://www.linkedin.com/in/rodrigogarzamx/)  
-**Professional focus:** Public & International Affairs · Business Analysis · Data Analytics  
-**Portfolio page:** [Professional Website — Projects](https://rogarzag.github.io/#projects)  
-**GitHub repository:** [connectatel-customer-usage-analysis](https://github.com/rogarzag/connectatel-customer-usage-analysis)  
+Most customers fell into the medium-usage segment. I used Python to compare usage patterns and identify groups worth targeting for retention.
+
+[Professional portfolio](https://rogarzag.github.io/#projects) · [GitHub portfolio](https://github.com/rogarzag) · [Rodrigo Garza García](https://www.linkedin.com/in/rodrigogarzamx/)
+
+<details>
+<summary>Project context and scope</summary>
+
 **Project focus:** Data Analytics · Data Quality · Customer Usage · Customer-Level Measures · Segmentation  
 **Project context:** TripleTen Data Analyst Bootcamp; guided portfolio project  
-**Data / project coverage:** Telecommunications customer, plan, and usage datasets; analysis period not specified in the README  
-**Professional links:** [GitHub profile](https://github.com/rogarzag) · [LinkedIn](https://www.linkedin.com/in/rodrigogarzamx/) · [Professional Website](https://rogarzag.github.io/)
+**Data / project coverage:** Telecommunications customer, plan, and usage datasets; analysis period not specified in the README
 
-## Project Overview
-
-Customer usage, segmentation, and statistical analysis for a telecommunications dataset using Python.
+</details>
 
 ## Project Context
 
